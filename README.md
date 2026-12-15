@@ -51,15 +51,15 @@ pageId| Page Id of the Hosted Page, it can be retrieved in Zuora application thr
 
 ```
     "us_sandbox":{
-        "username" : "abd",
-        "password" : "*****",
-        "oauth_token" : "a8bc1f351e6e43f68fd5e7eb76fcab23",
+        "username" : "<your-zuora-username>",
+        "password" : "<your-zuora-password>",
+        "oauth_token" : "<your-oauth-token>",
         "rsa_signature": "/v1/rsa-signatures",
         "zuora_base_url": "https://rest.apisandbox.zuora.com",
         "payment_page_url": "https://apisandbox.zuora.com/apps/PublicHostedPageLite.do",
-        "pageId": "8ad0877b82126d1c018214b14ff515e1",
-        "accountId":"40289da98233ea23018233f79044000f",
-        "publicKey": "*****"
+        "pageId": "<your-hosted-page-id>",
+        "accountId":"<your-account-id>",
+        "publicKey": "<your-hpm-public-key>"
     }
 ```
 

@@ -119,7 +119,7 @@ function loadPaymentPages(data, prepopulateFields, req) {
   // Please note that we need to send parameters according to our requiement.
   // For 3DS test
   // params["authorizationAmount"] = 12;
-  // params["field_accountId"] = "8adcf5348409a8190184146e5cb12bd3";
+  // params["field_accountId"] = "<your-account-id>";
   params['field_accountId'] = req.accountid;
   // params["field_passthrough1"] = "Test_Value_Passthrough1";
   params['paymentGateway'] = req.paymentGateway;
